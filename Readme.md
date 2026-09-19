@@ -309,7 +309,7 @@ After installation, restart the application.
 - The tool will show you which policies/locations are blocking deletion
 
 **User search not finding users**
-- Try partial matches (e.g., "beck" for "abecker@sfs.edu")
+- Try partial matches (e.g., "beck" for "user@contoso.com")
 - The search uses client-side fallback for better partial matching
 - Ensure you have User.Read.All permissions
 
